@@ -1,0 +1,273 @@
+{
+  "type": "ROCrate",
+  "sections": [
+    {
+      "id": "core",
+      "title": "Core Information",
+      "fields": [
+        {
+          "name": "@id",
+          "label": "Identifier",
+          "type": "text",
+          "required": true,
+          "readonly": true
+        },
+        {
+          "name": "name",
+          "label": "Name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "description",
+          "label": "Description",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "name": "version",
+          "label": "Version",
+          "type": "text",
+          "required": true,
+          "defaultValue": "1.0"
+        },
+        {
+          "name": "license",
+          "label": "License",
+          "type": "select",
+          "required": true,
+          "options": [
+            { "value": "https://creativecommons.org/licenses/by/4.0/", "label": "CC BY 4.0 - Attribution" },
+            { "value": "https://creativecommons.org/licenses/by-sa/4.0/", "label": "CC BY-SA 4.0 - Attribution-ShareAlike" },
+            { "value": "https://creativecommons.org/licenses/by-nc/4.0/", "label": "CC BY-NC 4.0 - Attribution-NonCommercial" },
+            { "value": "https://creativecommons.org/licenses/by-nc-sa/4.0/", "label": "CC BY-NC-SA 4.0" },
+            { "value": "https://creativecommons.org/licenses/by-nd/4.0/", "label": "CC BY-ND 4.0 - Attribution-NoDerivatives" },
+            { "value": "https://creativecommons.org/publicdomain/zero/1.0/", "label": "CC0 1.0 - Public Domain" },
+            { "value": "https://opensource.org/licenses/MIT", "label": "MIT License" },
+            { "value": "https://opensource.org/licenses/Apache-2.0", "label": "Apache License 2.0" },
+            { "value": "https://opensource.org/licenses/GPL-3.0", "label": "GNU GPL v3.0" },
+            { "value": "https://opensource.org/licenses/BSD-3-Clause", "label": "BSD 3-Clause License" },
+            { "value": "custom", "label": "Custom/Other" }
+          ]
+        },
+        {
+          "name": "identifier",
+          "label": "DOI/Identifier",
+          "type": "text",
+          "required": false,
+          "placeholder": "e.g., https://doi.org/10.18130/V3/B35XWX"
+        },
+        {
+          "name": "datePublished",
+          "label": "Publication Date",
+          "type": "date",
+          "required": true,
+          "defaultValue": "today"
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "title": "People & Contacts",
+      "fields": [
+        {
+          "name": "author",
+          "label": "Authors",
+          "type": "textarea",
+          "required": true,
+          "placeholder": "Comma-separated list of authors"
+        },
+        {
+          "name": "principalInvestigator",
+          "label": "Principal Investigator",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "contactEmail",
+          "label": "Contact Email",
+          "type": "email",
+          "required": false,
+          "placeholder": "contact@example.org"
+        }
+      ]
+    },
+    {
+      "id": "classification",
+      "title": "Classification & Keywords",
+      "fields": [
+        {
+          "name": "keywords",
+          "label": "Keywords",
+          "type": "keywords",
+          "required": true,
+          "placeholder": "Comma-separated keywords"
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Legal & Access",
+      "fields": [
+        {
+          "name": "conditionsOfAccess",
+          "label": "Conditions of Access",
+          "type": "textarea",
+          "required": false
+        },
+        {
+          "name": "copyrightNotice",
+          "label": "Copyright Notice",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "publisher",
+          "label": "Publisher",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "confidentialityLevel",
+          "label": "Confidentiality Level",
+          "type": "select",
+          "required": false,
+          "options": [
+            { "value": "Very Restricted", "label": "V - Very Restricted" },
+            { "value": "Restricted", "label": "R - Restricted" },
+            { "value": "Normal", "label": "N - Normal" },
+            { "value": "Moderate", "label": "M - Moderate" },
+            { "value": "Low", "label": "L - Low" },
+            { "value": "Unrestricted", "label": "U - Unrestricted" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "publications",
+      "title": "Publications & Citations",
+      "fields": [
+        {
+          "name": "associatedPublication",
+          "label": "Associated Publications",
+          "type": "textarea",
+          "required": false
+        },
+        {
+          "name": "citation",
+          "label": "Preferred Citation",
+          "type": "textarea",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "funding",
+      "title": "Funding & Support",
+      "fields": [
+        {
+          "name": "funder",
+          "label": "Funder",
+          "type": "textarea",
+          "required": false,
+          "placeholder": "Funding agencies and grant numbers"
+        }
+      ]
+    },
+    {
+      "id": "technical",
+      "title": "Technical Details",
+      "fields": [
+        {
+          "name": "contentSize",
+          "label": "Content Size",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "usageInfo",
+          "label": "Usage Information",
+          "type": "textarea",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "rai",
+      "title": "Responsible AI / Data Documentation",
+      "fields": [
+        {
+          "name": "rai:dataLimitations",
+          "label": "Data Limitations",
+          "type": "textarea",
+          "required": false,
+          "description": "Known limitations and non-recommended uses"
+        },
+        {
+          "name": "rai:dataBiases",
+          "label": "Potential Biases",
+          "type": "textarea",
+          "required": false
+        },
+        {
+          "name": "rai:dataUseCases",
+          "label": "Intended Use Cases",
+          "type": "textarea",
+          "required": false
+        },
+        {
+          "name": "rai:dataReleaseMaintenancePlan",
+          "label": "Maintenance Plan",
+          "type": "textarea",
+          "required": false
+        },
+        {
+          "name": "rai:dataCollection",
+          "label": "Data Collection Process",
+          "type": "textarea",
+          "required": false
+        },
+        {
+          "name": "rai:dataCollectionType",
+          "label": "Data Collection Type",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "rai:personalSensitiveInformation",
+          "label": "Personal or Sensitive Information",
+          "type": "textarea",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "ethics",
+      "title": "Ethics & Compliance",
+      "fields": [
+        {
+          "name": "ethicalReview",
+          "label": "Ethical Review",
+          "type": "textarea",
+          "required": false
+        },
+        {
+          "name": "humanSubject",
+          "label": "Human Subject Data",
+          "type": "select",
+          "required": false,
+          "options": [
+            { "value": "No", "label": "No" },
+            { "value": "Yes", "label": "Yes" }
+          ]
+        },
+        {
+          "name": "IRB",
+          "label": "IRB Number",
+          "type": "text",
+          "required": false
+        }
+      ]
+    }
+  ]
+}

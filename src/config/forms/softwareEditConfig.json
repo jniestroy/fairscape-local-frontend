@@ -1,0 +1,138 @@
+{
+  "type": "Software",
+  "sections": [
+    {
+      "id": "basic",
+      "title": "Basic Information",
+      "fields": [
+        {
+          "name": "@id",
+          "label": "Identifier",
+          "type": "text",
+          "required": true,
+          "readonly": true
+        },
+        {
+          "name": "name",
+          "label": "Name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "description",
+          "label": "Description",
+          "type": "textarea",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "keywords",
+      "title": "Keywords",
+      "fields": [
+        {
+          "name": "keywords",
+          "label": "Keywords",
+          "type": "keywords",
+          "required": true,
+          "placeholder": "Comma-separated keywords"
+        }
+      ]
+    },
+    {
+      "id": "versioning",
+      "title": "Version & Dates",
+      "fields": [
+        {
+          "name": "version",
+          "label": "Version",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "dateCreated",
+          "label": "Date Created",
+          "type": "date",
+          "required": false
+        },
+        {
+          "name": "dateModified",
+          "label": "Date Modified",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "datePublished",
+          "label": "Date Published",
+          "type": "date",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "attribution",
+      "title": "Attribution",
+      "fields": [
+        {
+          "name": "author",
+          "label": "Author",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "maintainer",
+          "label": "Maintainer",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "license",
+          "label": "License",
+          "type": "text",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "technical",
+      "title": "Technical Details",
+      "fields": [
+        {
+          "name": "fileFormat",
+          "label": "File Format (MIME type)",
+          "type": "text",
+          "required": true,
+          "placeholder": "e.g., text/x-python, application/javascript"
+        },
+        {
+          "name": "codeRepository",
+          "label": "Code Repository",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "contentUrl",
+          "label": "Content URL",
+          "type": "text",
+          "required": false,
+          "readonly": true,
+          "description": "Set automatically when a file is selected"
+        }
+      ]
+    },
+    {
+      "id": "provenance",
+      "title": "Provenance",
+      "fields": [
+        {
+          "name": "usedByComputation",
+          "label": "Used By Computations",
+          "type": "identifier_list",
+          "required": false,
+          "placeholder": "ARK IDs of Computations that used this software (comma-separated)",
+          "description": "List of Computation identifiers that used this software"
+        }
+      ]
+    }
+  ]
+}
