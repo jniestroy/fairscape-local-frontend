@@ -10,19 +10,22 @@
           "label": "Identifier",
           "type": "text",
           "required": true,
-          "readonly": true
+          "readonly": true,
+          "aiReady": true
         },
         {
           "name": "name",
           "label": "Name",
           "type": "text",
-          "required": true
+          "required": true,
+          "aiReady": true
         },
         {
           "name": "description",
           "label": "Description",
           "type": "textarea",
-          "required": true
+          "required": true,
+          "aiReady": true
         }
       ]
     },
@@ -35,6 +38,7 @@
           "label": "Keywords",
           "type": "keywords",
           "required": true,
+          "aiReady": true,
           "placeholder": "Comma-separated keywords"
         }
       ]
@@ -47,25 +51,29 @@
           "name": "version",
           "label": "Version",
           "type": "text",
-          "required": false
+          "required": false,
+          "aiReady": true
         },
         {
           "name": "dateCreated",
           "label": "Date Created",
           "type": "date",
-          "required": false
+          "required": false,
+          "aiReady": true
         },
         {
           "name": "dateModified",
           "label": "Date Modified",
           "type": "date",
-          "required": true
+          "required": true,
+          "aiReady": true
         },
         {
           "name": "datePublished",
           "label": "Date Published",
           "type": "date",
-          "required": false
+          "required": false,
+          "aiReady": false
         }
       ]
     },
@@ -77,19 +85,22 @@
           "name": "author",
           "label": "Author",
           "type": "text",
-          "required": true
+          "required": true,
+          "aiReady": true
         },
         {
           "name": "maintainer",
           "label": "Maintainer",
           "type": "text",
-          "required": false
+          "required": false,
+          "aiReady": true
         },
         {
           "name": "license",
           "label": "License",
           "type": "text",
-          "required": true
+          "required": true,
+          "aiReady": true
         }
       ]
     },
@@ -102,13 +113,15 @@
           "label": "File Format (MIME type)",
           "type": "text",
           "required": true,
+          "aiReady": true,
           "placeholder": "e.g., text/x-python, application/javascript"
         },
         {
           "name": "codeRepository",
           "label": "Code Repository",
           "type": "text",
-          "required": false
+          "required": false,
+          "aiReady": true
         },
         {
           "name": "contentUrl",
@@ -116,6 +129,7 @@
           "type": "text",
           "required": false,
           "readonly": true,
+          "aiReady": false,
           "description": "Set automatically when a file is selected"
         }
       ]
@@ -129,8 +143,31 @@
           "label": "Used By Computations",
           "type": "identifier_list",
           "required": false,
+          "aiReady": false,
           "placeholder": "ARK IDs of Computations that used this software (comma-separated)",
           "description": "List of Computation identifiers that used this software"
+        }
+      ]
+    },
+    {
+      "id": "publications",
+      "title": "Publications & Documentation",
+      "fields": [
+        {
+          "name": "associatedPublication",
+          "label": "Associated Publication",
+          "type": "text",
+          "required": false,
+          "aiReady": true,
+          "placeholder": "URL or DOI of associated publication"
+        },
+        {
+          "name": "additionalDocumentation",
+          "label": "Additional Documentation",
+          "type": "text",
+          "required": false,
+          "aiReady": false,
+          "placeholder": "URL to additional documentation"
         }
       ]
     }

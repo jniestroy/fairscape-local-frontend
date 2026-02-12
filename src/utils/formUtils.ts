@@ -23,6 +23,7 @@ export interface FormField {
   options?: { value: string; label: string }[];
   rows?: number;
   defaultValue?: string;
+  aiReady?: boolean;
 }
 
 export const initializeFormFromConfig = (

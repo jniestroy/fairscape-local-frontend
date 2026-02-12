@@ -9,6 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@hello-pangea/dnd": "^18.0.1",
     "ajv": "^8.17.1",
     "ajv-formats": "^3.0.1",
     "react": "^19.0.0",

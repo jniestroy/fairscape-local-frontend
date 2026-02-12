@@ -10,25 +10,29 @@
           "label": "Identifier",
           "type": "text",
           "required": true,
-          "readonly": true
+          "readonly": true,
+          "aiReady": true
         },
         {
           "name": "name",
           "label": "Name",
           "type": "text",
-          "required": true
+          "required": true,
+          "aiReady": true
         },
         {
           "name": "description",
           "label": "Description",
           "type": "textarea",
-          "required": true
+          "required": true,
+          "aiReady": true
         },
         {
           "name": "version",
           "label": "Version",
           "type": "text",
           "required": true,
+          "aiReady": true,
           "defaultValue": "1.0"
         },
         {
@@ -36,6 +40,7 @@
           "label": "License",
           "type": "select",
           "required": true,
+          "aiReady": true,
           "options": [
             { "value": "https://creativecommons.org/licenses/by/4.0/", "label": "CC BY 4.0 - Attribution" },
             { "value": "https://creativecommons.org/licenses/by-sa/4.0/", "label": "CC BY-SA 4.0 - Attribution-ShareAlike" },
@@ -51,17 +56,11 @@
           ]
         },
         {
-          "name": "identifier",
-          "label": "DOI/Identifier",
-          "type": "text",
-          "required": false,
-          "placeholder": "e.g., https://doi.org/10.18130/V3/B35XWX"
-        },
-        {
           "name": "datePublished",
           "label": "Publication Date",
           "type": "date",
           "required": true,
+          "aiReady": true,
           "defaultValue": "today"
         }
       ]
@@ -73,21 +72,24 @@
         {
           "name": "author",
           "label": "Authors",
-          "type": "textarea",
+          "type": "text",
           "required": true,
-          "placeholder": "Comma-separated list of authors"
+          "aiReady": true,
+          "placeholder": "First Last, First Last, ..."
         },
         {
           "name": "principalInvestigator",
           "label": "Principal Investigator",
           "type": "text",
-          "required": false
+          "required": false,
+          "aiReady": true
         },
         {
           "name": "contactEmail",
           "label": "Contact Email",
           "type": "email",
           "required": false,
+          "aiReady": false,
           "placeholder": "contact@example.org"
         }
       ]
@@ -101,7 +103,22 @@
           "label": "Keywords",
           "type": "keywords",
           "required": true,
+          "aiReady": true,
           "placeholder": "Comma-separated keywords"
+        }
+      ]
+    },
+    {
+      "id": "identifier",
+      "title": "Identifiers",
+      "fields": [
+        {
+          "name": "identifier",
+          "label": "DOI / External Identifier",
+          "type": "text",
+          "required": false,
+          "aiReady": true,
+          "placeholder": "e.g., https://doi.org/10.18130/V3/B35XWX"
         }
       ]
     },
@@ -113,25 +130,22 @@
           "name": "conditionsOfAccess",
           "label": "Conditions of Access",
           "type": "textarea",
-          "required": false
-        },
-        {
-          "name": "copyrightNotice",
-          "label": "Copyright Notice",
-          "type": "text",
-          "required": false
+          "required": false,
+          "aiReady": true
         },
         {
           "name": "publisher",
           "label": "Publisher",
           "type": "text",
-          "required": false
+          "required": false,
+          "aiReady": true
         },
         {
           "name": "confidentialityLevel",
           "label": "Confidentiality Level",
           "type": "select",
           "required": false,
+          "aiReady": true,
           "options": [
             { "value": "Very Restricted", "label": "V - Very Restricted" },
             { "value": "Restricted", "label": "R - Restricted" },
@@ -140,6 +154,13 @@
             { "value": "Low", "label": "L - Low" },
             { "value": "Unrestricted", "label": "U - Unrestricted" }
           ]
+        },
+        {
+          "name": "copyrightNotice",
+          "label": "Copyright Notice",
+          "type": "text",
+          "required": false,
+          "aiReady": false
         }
       ]
     },
@@ -151,13 +172,15 @@
           "name": "associatedPublication",
           "label": "Associated Publications",
           "type": "textarea",
-          "required": false
+          "required": false,
+          "aiReady": true
         },
         {
           "name": "citation",
           "label": "Preferred Citation",
           "type": "textarea",
-          "required": false
+          "required": false,
+          "aiReady": false
         }
       ]
     },
@@ -170,25 +193,8 @@
           "label": "Funder",
           "type": "textarea",
           "required": false,
+          "aiReady": true,
           "placeholder": "Funding agencies and grant numbers"
-        }
-      ]
-    },
-    {
-      "id": "technical",
-      "title": "Technical Details",
-      "fields": [
-        {
-          "name": "contentSize",
-          "label": "Content Size",
-          "type": "text",
-          "required": false
-        },
-        {
-          "name": "usageInfo",
-          "label": "Usage Information",
-          "type": "textarea",
-          "required": false
         }
       ]
     },
@@ -201,43 +207,50 @@
           "label": "Data Limitations",
           "type": "textarea",
           "required": false,
+          "aiReady": false,
           "description": "Known limitations and non-recommended uses"
         },
         {
           "name": "rai:dataBiases",
           "label": "Potential Biases",
           "type": "textarea",
-          "required": false
+          "required": false,
+          "aiReady": false
         },
         {
           "name": "rai:dataUseCases",
           "label": "Intended Use Cases",
           "type": "textarea",
-          "required": false
+          "required": false,
+          "aiReady": false
         },
         {
           "name": "rai:dataReleaseMaintenancePlan",
           "label": "Maintenance Plan",
           "type": "textarea",
-          "required": false
+          "required": false,
+          "aiReady": false
         },
         {
           "name": "rai:dataCollection",
           "label": "Data Collection Process",
           "type": "textarea",
-          "required": false
+          "required": false,
+          "aiReady": false
         },
         {
           "name": "rai:dataCollectionType",
           "label": "Data Collection Type",
           "type": "text",
-          "required": false
+          "required": false,
+          "aiReady": false
         },
         {
           "name": "rai:personalSensitiveInformation",
           "label": "Personal or Sensitive Information",
           "type": "textarea",
-          "required": false
+          "required": false,
+          "aiReady": false
         }
       ]
     },
@@ -249,13 +262,15 @@
           "name": "ethicalReview",
           "label": "Ethical Review",
           "type": "textarea",
-          "required": false
+          "required": false,
+          "aiReady": false
         },
         {
           "name": "humanSubject",
           "label": "Human Subject Data",
           "type": "select",
           "required": false,
+          "aiReady": false,
           "options": [
             { "value": "No", "label": "No" },
             { "value": "Yes", "label": "Yes" }
@@ -265,7 +280,8 @@
           "name": "IRB",
           "label": "IRB Number",
           "type": "text",
-          "required": false
+          "required": false,
+          "aiReady": false
         }
       ]
     }

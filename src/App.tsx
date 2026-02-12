@@ -7,6 +7,7 @@ import { RoCrateProvider } from "./context/RoCrateContext";
 import DashboardPage from "./pages/DashboardPage";
 import MetadataViewPage from "./pages/MetadataViewPage";
 import CreateEntityPage from "./pages/CreateEntityPage";
+import CreateCratePage from "./pages/CreateCratePage";
 
 const App: React.FC = () => {
   return (
@@ -19,6 +20,7 @@ const App: React.FC = () => {
               <Route path="/" element={<DashboardPage />} />
               <Route path="/view/:index" element={<MetadataViewPage />} />
               <Route path="/create" element={<CreateEntityPage />} />
+              <Route path="/create-crate" element={<CreateCratePage />} />
             </Routes>
           </main>
         </BrowserRouter>

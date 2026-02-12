@@ -47,3 +47,23 @@ export interface CrateSummary {
   other: number;
   totalEntities: number;
 }
+
+export type MetadataLevel = "minimal" | "ai-ready" | "all";
+
+export interface DirectoryFile {
+  file: File;
+  relativePath: string;
+  name: string;
+  extension: string;
+  size: number;
+  mimeType: string;
+  classification: "dataset" | "software";
+}
+
+export interface DraftCrate {
+  rootMetadata: RawGraphEntity;
+  entities: RawGraphEntity[];
+  directoryFiles: DirectoryFile[];
+  metadataLevel: MetadataLevel;
+  selectedDirName: string;
+}
